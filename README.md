@@ -28,7 +28,7 @@
 <br />
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-682%20hrs%207%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-682%20hrs%209%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-7%20hrs%2030%20mins-blue?style=flat)
 
@@ -75,28 +75,28 @@ Sunday                   164 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Python                   27 mins             █████████████░░░░░░░░░░░░   50.32 % 
-TypeScript               14 mins             ███████░░░░░░░░░░░░░░░░░░   26.90 % 
-JSON                     8 mins              ████░░░░░░░░░░░░░░░░░░░░░   15.72 % 
-Other                    3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.28 % 
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.78 % 
+Python                   27 mins             ████████████░░░░░░░░░░░░░   48.45 % 
+TypeScript               17 mins             ███████░░░░░░░░░░░░░░░░░░   29.59 % 
+JSON                     8 mins              ████░░░░░░░░░░░░░░░░░░░░░   15.16 % 
+Other                    3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.05 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 % 
 
 🔥 Editors: 
-Zed                      1 hr 10 mins        █████████████████████████   100.00 % 
+Zed                      1 hr 12 mins        █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-mirage-backend           38 mins             ██████████████░░░░░░░░░░░   54.36 % 
-mirage-frontend          32 mins             ███████████░░░░░░░░░░░░░░   45.61 % 
+mirage-backend           38 mins             █████████████░░░░░░░░░░░░   52.79 % 
+mirage-frontend          34 mins             ████████████░░░░░░░░░░░░░   47.19 % 
 Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 💻 Operating System: 
-Mac                      1 hr 10 mins        █████████████████████████   100.00 % 
+Mac                      1 hr 12 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 7 mins (95.27%)
+⏱ AI Coding Time: 1 hr 7 mins (92.43%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
@@ -132,6 +132,6 @@ Java                     2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/simplystudios/simplystudios/main/assets/bar_graph.png)
 
 
- Last Updated on 28/11/2026 01:35:16 UTC
+ Last Updated on 28/11/2026 23:54:05 UTC
 <!--END_SECTION:waka-->
 </details>
