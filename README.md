@@ -75,45 +75,29 @@ Sunday                   164 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-TypeScript               41 mins             █████████████░░░░░░░░░░░░   51.19 % 
-Python                   28 mins             █████████░░░░░░░░░░░░░░░░   35.12 % 
-JSON                     10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.41 % 
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
-HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+TypeScript               5 mins              ████████████░░░░░░░░░░░░░   49.30 % 
+Python                   3 mins              ████████░░░░░░░░░░░░░░░░░   30.06 % 
+JSON                     2 mins              █████░░░░░░░░░░░░░░░░░░░░   18.68 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 % 
+HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
 
 🔥 Editors: 
-Zed                      1 hr 21 mins        █████████████████████████   100.00 % 
+Zed                      11 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-mirage-frontend          38 mins             ████████████░░░░░░░░░░░░░   46.68 % 
-mirage-backend           37 mins             ███████████░░░░░░░░░░░░░░   45.85 % 
-Ruhma                    3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.81 % 
-Unknown Project          2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.66 % 
+Ruhma                    3 mins              ████████░░░░░░░░░░░░░░░░░   33.01 % 
+mirage-backend           3 mins              ████████░░░░░░░░░░░░░░░░░   30.34 % 
+mirage-frontend          2 mins              █████░░░░░░░░░░░░░░░░░░░░   18.40 % 
+Unknown Project          2 mins              █████░░░░░░░░░░░░░░░░░░░░   18.26 % 
 
 💻 Operating System: 
-Mac                      1 hr 21 mins        █████████████████████████   100.00 % 
+Mac                      11 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 9 mins (85.43%)
-
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
-
-🔤 171,525 Input Tokens, 4,264 Output Tokens
-
-💵 $0.29 Estimated AI Cost This Week
-
-🧠 1 AI Sessions, 8 AI Prompts
-
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 206 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
@@ -133,6 +117,6 @@ Java                     2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/simplystudios/simplystudios/main/assets/bar_graph.png)
 
 
- Last Updated on 02/12/2026 15:16:15 UTC
+ Last Updated on 03/12/2026 19:51:27 UTC
 <!--END_SECTION:waka-->
 </details>
