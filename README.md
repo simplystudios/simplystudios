@@ -75,23 +75,23 @@ Sunday                   164 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-TypeScript               5 mins              ████████████░░░░░░░░░░░░░   49.30 % 
-Python                   3 mins              ████████░░░░░░░░░░░░░░░░░   30.06 % 
-JSON                     2 mins              █████░░░░░░░░░░░░░░░░░░░░   18.68 % 
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 % 
-HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
+TypeScript               3 mins              ██████████░░░░░░░░░░░░░░░   38.32 % 
+Python                   3 mins              █████████░░░░░░░░░░░░░░░░   36.60 % 
+JSON                     2 mins              ██████░░░░░░░░░░░░░░░░░░░   22.68 % 
+Markdown                 0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.23 % 
+HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
 
 🔥 Editors: 
-Zed                      11 mins             █████████████████████████   100.00 % 
+Zed                      9 mins              █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-Ruhma                    3 mins              ████████░░░░░░░░░░░░░░░░░   33.01 % 
-mirage-backend           3 mins              ████████░░░░░░░░░░░░░░░░░   30.34 % 
-mirage-frontend          2 mins              █████░░░░░░░░░░░░░░░░░░░░   18.40 % 
-Unknown Project          2 mins              █████░░░░░░░░░░░░░░░░░░░░   18.26 % 
+Ruhma                    3 mins              ██████████░░░░░░░░░░░░░░░   40.38 % 
+mirage-backend           3 mins              █████████░░░░░░░░░░░░░░░░   36.77 % 
+Unknown Project          2 mins              ██████░░░░░░░░░░░░░░░░░░░   22.34 % 
+mirage-frontend          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 % 
 
 💻 Operating System: 
-Mac                      11 mins             █████████████████████████   100.00 % 
+Mac                      9 mins              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -117,6 +117,6 @@ Java                     2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/simplystudios/simplystudios/main/assets/bar_graph.png)
 
 
- Last Updated on 05/12/2026 01:14:38 UTC
+ Last Updated on 06/12/2026 00:27:32 UTC
 <!--END_SECTION:waka-->
 </details>
