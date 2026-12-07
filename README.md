@@ -75,23 +75,16 @@ Sunday                   164 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-TypeScript               3 mins              ██████████░░░░░░░░░░░░░░░   38.32 % 
-Python                   3 mins              █████████░░░░░░░░░░░░░░░░   36.60 % 
-JSON                     2 mins              ██████░░░░░░░░░░░░░░░░░░░   22.68 % 
-Markdown                 0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.23 % 
-HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Zed                      9 mins              █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-Ruhma                    3 mins              ██████████░░░░░░░░░░░░░░░   40.38 % 
-mirage-backend           3 mins              █████████░░░░░░░░░░░░░░░░   36.77 % 
-Unknown Project          2 mins              ██████░░░░░░░░░░░░░░░░░░░   22.34 % 
-mirage-frontend          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Mac                      9 mins              █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
@@ -117,6 +110,6 @@ Java                     2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/simplystudios/simplystudios/main/assets/bar_graph.png)
 
 
- Last Updated on 06/12/2026 00:27:32 UTC
+ Last Updated on 07/12/2026 00:31:51 UTC
 <!--END_SECTION:waka-->
 </details>
